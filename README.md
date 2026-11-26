@@ -26,7 +26,6 @@ The CONTRASTY website was designed in Figma with a focus on clean UI, simple nav
 - Live Colour Preview
 - WCAG AA & AAA Accessibility Check
 - Pass / Fail Results
-- Light & Dark Mode
 - Responsive Design
 
 ## 📁 Project Structure
